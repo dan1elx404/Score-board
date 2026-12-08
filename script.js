@@ -1,16 +1,28 @@
 
 let hscoreEl = document.getElementById("homeScore")
-
+let twoEl = document.getElementById("two")
 let score = 0
 
+/*
+*/
 function one() {
     score = score + 1
     hscoreEl.innerText = score
 }
+
+//using event lisener
+twoEl.addEventListener("click", function (){
+  score = score +2
+  hscoreEl.innerText = score
+})
+/*
 function two(){
   score = score + 2
   hscoreEl.innerText = score
 }
+*/
+
+
 function three(){
   score = score + 3
   hscoreEl.innerText = score
